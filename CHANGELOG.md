@@ -1,5 +1,13 @@
 # Changelog
 
+## [5.3.7](https://github.com/matthewhartstonge/hasher/compare/v5.3.6...v5.3.7) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** bump github.com/matthewhartstonge/argon2 from 1.6.6 to 1.6.7 ([#92](https://github.com/matthewhartstonge/hasher/issues/92)) ([e5fe583](https://github.com/matthewhartstonge/hasher/commit/e5fe58392f876b9ab49eb4aceb5cb450158da188))
+* **deps:** bump golangci/golangci-lint-action from 9.3.0 to 10.0.0 ([#93](https://github.com/matthewhartstonge/hasher/issues/93)) ([115c3ec](https://github.com/matthewhartstonge/hasher/commit/115c3ec2a23f7ecb5aaa7a43c7c71854313ca8fc))
+
 ## [5.3.6](https://github.com/matthewhartstonge/hasher/compare/v5.3.5...v5.3.6) (2026-12-18)
 
 
