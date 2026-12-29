@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.3.8](https://github.com/matthewhartstonge/hasher/compare/v5.3.7...v5.3.8) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** bump github.com/matthewhartstonge/argon2 from 1.6.7 to 1.6.8 ([#95](https://github.com/matthewhartstonge/hasher/issues/95)) ([59be0e1](https://github.com/matthewhartstonge/hasher/commit/59be0e12ca4db89aa3e52e8248b1ccbd3a442e85))
+
 ## [5.3.7](https://github.com/matthewhartstonge/hasher/compare/v5.3.6...v5.3.7) (2026-12-24)
 
 
